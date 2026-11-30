@@ -14,7 +14,7 @@ Petunjuk menjalankan ulang seluruh tahap ada pada `README.md` di akar repositori
 
 Durasi maksimum 3 menit sesuai ketentuan soal.
 
-Tautan: _[BELUM DIISI — tempel tautan video di sini]_
+Tautan: https://drive.google.com/drive/folders/1n0zKV5BMIPZ_EeNE7RzubZuC_qTS2d9L
 
 Isi video yang perlu tampak: kendali real-time (rileks - genggam), uji genggam
 objek, dan mode fallback saat komputer diputus.
