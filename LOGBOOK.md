@@ -23,22 +23,28 @@ Koordinasi repositori dan penyusunan naskah laporan: Qiara.
 | 2026-11-17 | Seluruh anggota | Sesi laboratorium: perakitan Arduino UNO + shield Olimex SHIELD-EKG-EMG + servo; perekaman terpandu Tahap 1 (6 sesi) | `data/tahap1_*.csv`, `figures/tahap1_*.png` |
 | 2026-11-17 | Asti, Rizqi | Perekaman data latih sebagai subjek (2 subjek x 2 sesi x 20 s rileks/genggam; elektroda dilepas-pasang antar sesi) | `data/latih/*.csv` |
 | 2026-11-23 | Qiara | Inisialisasi repositori, unggah baseline kode Tahap 1-4, penyusunan README | `da71fe2`, `131339c` |
+| 2026-11-23 | Qiara | Penyusunan kerangka naskah di Overleaf (format IEEE dua kolom); penulisan Bab 1 (latar belakang & tujuan) dan Bab 2 (arsitektur umum, diagram blok TikZ, tabel komponen perangkat keras) | naskah Overleaf |
+| 2026-11-23 | Qiara | Penulisan Bab 3.1 (metode akuisisi Tahap 1) dan Bab 4.1 (hasil verifikasi); analisis ulang 6 berkas `data/tahap1_*.csv` untuk menurunkan Tabel III (fs, saturasi, rasio RMS, porsi dengung 50 Hz) | naskah Overleaf, Tabel III |
+| 2026-11-23 | Qiara | Penyiapan paket materi (kode, data, gambar, sumber LaTeX) untuk dibagikan ke seluruh anggota | `PANDUAN_TIM.md`, arsip materi |
 | 2026-11-28 | Regita | Pengukuran latensi end-to-end dari rekaman video 30 fps | `060eaed` - `ukur_latensi.py`, `hasil_IMG_4518_Relax_Grip_20_times.csv` |
 | 2026-11-30 | Asti | Skrip evaluasi kuantitatif Tahap 2: redaman 50/100 Hz per sesi, validasi `sosfilt` vs `filtfilt`, streaming vs offline | `d357354`, `89ae38e`, `0ab5b2d` - `tahap2_evaluasi.py` |
 | 2026-11-30 | Rizqi | Dokumentasi validasi model dan penetapan ambang ZC pada Tahap 3 | `15aa94b`, `b9dc40d`, `ab76f61` - `tahap3_learning.py` |
+| 2026-11-30 | Qiara | Pemeriksaan naskah final terhadap soal dan rubrik UTS; identifikasi butir yang belum terpenuhi (nilai gain, penempatan elektroda di Bab 2, pertanyaan penelitian, lampiran, diagram alir logika kontrol, target latensi p95) | daftar perbaikan untuk tiap anggota |
+| 2026-11-30 | Qiara | Koreksi inkonsistensi naskah: rentang sudut servo (20 - 25 derajat), istilah rasio MAV - rasio RMS pada Intisari, status pencapaian latensi pada Tabel X | naskah Overleaf |
+| 2026-11-30 | Qiara | Penyusunan LOGBOOK.md dan berkas lampiran | `6499cf2` |
 
 ## Diisi masing-masing anggota
 
+Lengkapi baris di bawah dengan kegiatan yang tidak meninggalkan jejak commit.
+Contoh: penulisan bagian naskah di Overleaf, sesi pengujian di laboratorium,
+uji genggam objek, pengambilan video demonstrasi, penandatanganan formulir
+persetujuan subjek.
+
 | Tanggal | Anggota | Kegiatan | Keluaran / commit |
 |---|---|---|---|
+|  | Asti | _[mis. penulisan Bab 3.2 dan Bab 4.2 di Overleaf]_ |  |
+|  | Rizqi | _[mis. penulisan Bab 3.3, Bab 3.4, dan Bab 4.3 di Overleaf]_ |  |
+|  | Regita | _[mis. uji genggam objek, pengambilan video demonstrasi, penulisan Bab 4.4]_ |  |
 |  |  |  |  |
 |  |  |  |  |
 |  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-
-> Kegiatan yang tidak menghasilkan commit tetap perlu dicatat di sini - misalnya
-> penulisan bagian naskah laporan di Overleaf, sesi pengujian di laboratorium,
-> uji genggam objek, pengambilan video demonstrasi, serta penyusunan formulir
-> persetujuan subjek - karena riwayat commit saja tidak menangkapnya.
