@@ -61,7 +61,7 @@ pengujian lanjutan, dan penulisan laporan untuk setiap tahap:
 | Penanggung Jawab | Tahap | Berkas Terkait |
 |---|---|---|
 | Qiara | Tahap 1 — Akuisisi sinyal real-time; koordinasi repositori | `tahap1_realtime_plot.py`, `data/tahap1_*.csv`, `emg_robot_hand_uts/emg_robot_hand_uts.ino`, `README.md` |
-| Asti | Tahap 2 — Penyaringan sinyal digital | `tahap2_filter.py`, `emg_common.py`, `figures/tahap2_*.png` |
+| Asti | Tahap 2 — Penyaringan sinyal digital | `tahap2_filter.py`, `tahap2_evaluasi.py`, `emg_common.py`, `figures/tahap2_*.png` |
 | Rizqi | Tahap 3 — Ekstraksi ciri dan pembelajaran mesin; strategi keputusan ambang pada Tahap 4 | `rekam_data.py`, `tahap3_learning.py`, `model.json`, bagian logika keputusan pada `tahap4_control.py` |
 | Regita | Tahap 4 — Pengujian dan eksekusi kendali; dokumentasi lampiran | bagian pencatatan log pada `tahap4_control.py`, `log_*.csv`, tabel pengujian genggam objek, video demonstrasi, formulir persetujuan subjek |
 
