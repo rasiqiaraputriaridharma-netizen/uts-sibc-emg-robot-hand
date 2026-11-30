@@ -24,6 +24,7 @@ pip install pyserial numpy scipy matplotlib pandas scikit-learn
 | 1 | `python tahap1_realtime_plot.py --port COM3`, lalu tekan `r` | Rasio RMS, status saturasi, laju sampel; tersimpan di `data/tahap1_*.csv` |
 | 2 | `python rekam_data.py --port COM3 --nama <subjek> --sesi 1` (lepas-pasang elektroda, ulangi dengan `--sesi 2`; diulang untuk setiap subjek) | `data/latih/*.csv` |
 | 3 | `python tahap2_filter.py` | Diagram Bode, sinyal waktu, Welch PSD di `figures/`; nilai redaman 50 Hz dan tunda kelompok |
+| 3b | `python tahap2_evaluasi.py` | Tabel IV laporan: redaman 50/100 Hz per sesi, validasi sosfilt vs filtfilt, streaming vs offline → `figures/tahap2_evaluasi.csv` |
 | 4 | `python tahap3_learning.py` | `model.json`, akurasi validasi silang dan sesi 2, persamaan model, saran ambang fallback |
 | 5 | Isi nilai ambang fallback pada `.ino`, lalu unggah ulang | Mekanisme fallback siap digunakan |
 | 6 | `python tahap4_control.py --port COM3` | Kendali servo real-time; log tersimpan di `kontrol_log.csv` |
