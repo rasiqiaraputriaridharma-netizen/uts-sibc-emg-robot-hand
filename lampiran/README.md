@@ -29,8 +29,8 @@ Tautan formulir: https://drive.google.com/file/d/1S3XE3ytCTuJuiIjcsMPE4c4tJv3HE4
 
 | Subjek | Berkas data | Status formulir |
 |---|---|---|
-| Nai'lah Faustina Utari (Asti) | `data/latih/andi_*.csv` | Terisi dan ditandatangani elektronik (30 Nov 2026) |
-| Muhammad Rizqi Aminuddin | `data/latih/rizqi_*.csv` | _[menunggu pengisian oleh subjek]_ |
+| Nai'lah Faustina Utari (Asti) | `data/latih/andi_*.csv` | Terisi dan ditandatangani elektronik (17 Nov 2026) |
+| Muhammad Rizqi Aminuddin | `data/latih/rizqi_*.csv` | Terisi dan ditandatangani elektronik (17 Nov 2026) |
 
 > Catatan: berkas data latih Nai'lah menggunakan awalan `andi_` karena mengikuti
 > contoh nama pada perintah `rekam_data.py --nama andi` di program acuan.
