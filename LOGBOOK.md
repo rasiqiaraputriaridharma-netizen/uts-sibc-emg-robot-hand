@@ -10,7 +10,7 @@ oleh masing-masing anggota.
 | Tahap | Penanggung jawab | Berkas utama |
 |---|---|---|
 | 1 — Akuisisi sinyal real-time | Rasi Qiara Putri Aridharma | `tahap1_realtime_plot.py`, `emg_robot_hand_uts/`, `data/tahap1_*.csv` |
-| 2 — Filter digital | Nai'lah Faustina Utari | `tahap2_filter.py`, `tahap2_evaluasi.py`, `emg_common.py` |
+| 2 — Filter digital | Nai'lah Faustina Utari | `tahap2_filter.py`, `tahap2_evaluasi.py`, `emg_common.py`, `figures/tahap2_*.png` |
 | 3 — Persamaan & learning | Muhammad Rizqi Aminuddin | `tahap3_learning.py`, `rekam_data.py`, `model.json` |
 | 4 — Keputusan & kendali servo | Regita Aulia | `tahap4_control.py`, `ukur_latensi.py`, `log_*.csv` |
 
