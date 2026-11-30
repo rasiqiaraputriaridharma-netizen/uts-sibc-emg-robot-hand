@@ -5,7 +5,7 @@ Rekam data latih untuk tahap 3: RILEKS 20 s lalu GENGGAM 20 s (satu perintah).
     python rekam_data.py --port COM3 --nama andi --sesi 1
     (lepas-pasang elektroda)
     python rekam_data.py --port COM3 --nama andi --sesi 2
-    ... ulangi untuk anggota kedua.
+    ... ulangi untuk anggota kedua (Rizqi).
 
 Hasil: data/latih/<nama>_s<sesi>_relax.csv dan ..._grip.csv (kolom t,raw)
 """
